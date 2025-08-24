@@ -1,0 +1,16 @@
+StudentID,Name,Semester,Week,Status
+101,Amit Kumar,1,1,Present
+102,Neha Singh,1,1,Absent
+103,Rahul Verma,1,1,Authorised
+104,Pooja Reddy,1,1,Non-Authorised
+105,Ramesh Yadav,1,1,Present
+106,Anita Sharma,1,2,Present
+107,Suresh Patel,1,2,Absent
+108,Kiran Das,1,2,Absent
+109,Vikram Rao,1,2,Authorised
+110,Meena Gupta,1,2,Absent
+111,Rohit Sen,2,1,Absent
+112,Deepa Nair,2,1,Absent
+113,Sunil Kumar,2,1,Present
+114,Priya Mehta,2,1,Non-Authorised
+115,Arjun Das,2,1,Present

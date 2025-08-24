@@ -1,0 +1,12 @@
+[
+  {"StudentID": 101, "Name": "Alice", "Semester": 1, "Week": 1, "Status": "Present"},
+  {"StudentID": 102, "Name": "Bob", "Semester": 1, "Week": 1, "Status": "Absent"},
+  {"StudentID": 103, "Name": "Charlie", "Semester": 1, "Week": 1, "Status": "Present"},
+  {"StudentID": 104, "Name": "David", "Semester": 1, "Week": 2, "Status": "Present"},
+  {"StudentID": 105, "Name": "Eva", "Semester": 1, "Week": 2, "Status": "Absent"},
+  {"StudentID": 106, "Name": "Frank", "Semester": 2, "Week": 1, "Status": "Present"},
+  {"StudentID": 107, "Name": "Grace", "Semester": 2, "Week": 1, "Status": "Absent"},
+  {"StudentID": 108, "Name": "Hannah", "Semester": 2, "Week": 2, "Status": "Present"},
+  {"StudentID": 109, "Name": "Ian", "Semester": 2, "Week": 2, "Status": "Absent"},
+  {"StudentID": 110, "Name": "Judy", "Semester": 2, "Week": 3, "Status": "Present"}
+]
